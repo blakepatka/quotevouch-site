@@ -1,0 +1,186 @@
+/*
+  QuoteVouch public pages: one stylesheet, no scripts, no web fonts, nothing loaded from another site.
+  Colours are the brand's (BrandAssets/Guidelines): Signal Yellow fills and rules, never text on a light background.
+*/
+
+:root {
+  color-scheme: light dark;
+  --bg: #F8F7F2;          /* Porcelain */
+  --surface: #FFFDF7;     /* Warm White */
+  --text: #161715;        /* Graphite Black, 16.8:1 on Porcelain */
+  --muted: #565850;       /* 6.7:1 on Porcelain */
+  --rule: #DDDACE;
+  --accent: #F5C542;      /* Signal Yellow */
+  --link: #161715;
+  --focus: #8A5E00;
+  --callout: #FFF4CC;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161715;        /* Graphite Black */
+    --surface: #21231F;   /* Carbon */
+    --text: #F8F7F2;      /* Porcelain */
+    --muted: #B6B8AE;
+    --rule: #3A3C36;
+    --link: #F5C542;      /* yellow is text only on dark */
+    --focus: #FFDA57;
+    --callout: #2B2D28;   /* Charcoal Surface */
+  }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.wrap {
+  width: min(100% - 2.5rem, 46rem);
+  margin-inline: auto;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  z-index: 10;
+  padding: .5rem .75rem;
+  background: var(--text);
+  color: var(--bg);
+}
+.skip:focus { left: .75rem; top: .75rem; }
+
+/* Header and footer */
+
+.site-header { border-bottom: 1px solid var(--rule); }
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+  padding-block: 1rem;
+}
+.brand { display: inline-block; line-height: 0; }
+.brand img { display: block; height: 40px; width: auto; }
+.site-header nav { display: flex; gap: 1.5rem; }
+.site-header nav a { font-weight: 600; }
+
+footer {
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: .9375rem;
+}
+footer .wrap { padding-block: 1.5rem 2.5rem; }
+footer p { margin: 0 0 .5rem; }
+footer a { color: inherit; }
+
+/* Text */
+
+main { padding-block: 2.5rem 4rem; }
+
+h1, h2, h3 { line-height: 1.2; letter-spacing: -.01em; }
+
+h1 {
+  margin: 0 0 .75rem;
+  font-size: clamp(2rem, 6.5vw, 2.75rem);
+  font-weight: 800;
+}
+h1::before {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: .5rem;
+  margin-bottom: 1.25rem;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+h2 { margin: 2.75rem 0 .75rem; font-size: 1.5rem; font-weight: 700; }
+h3 { margin: 0 0 .25rem; font-size: 1.125rem; font-weight: 700; }
+
+p, ul, ol, dl { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin-bottom: .4rem; }
+
+a {
+  color: var(--link);
+  text-decoration-line: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: .18em;
+  text-underline-offset: .2em;
+}
+a:hover { text-decoration-color: currentColor; }
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.lede { font-size: 1.25rem; line-height: 1.55; }
+.meta { margin-bottom: 1.5rem; color: var(--muted); }
+
+/* Blocks */
+
+.callout {
+  margin: 1.75rem 0 2rem;
+  padding: 1rem 1.25rem;
+  background: var(--callout);
+  border-left: .5rem solid var(--accent);
+  border-radius: .25rem;
+}
+.callout > :last-child { margin-bottom: 0; }
+
+/* One situation in which something leaves the iPhone: a title, then what / to whom / why. */
+.flow {
+  margin: 0 0 1rem;
+  padding: 1.1rem 1.25rem .6rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: .75rem;
+}
+.flow dl { margin: 0; }
+.flow dt {
+  margin-top: .75rem;
+  color: var(--muted);
+  font-size: .8125rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.flow dd { margin: .15rem 0 .5rem; }
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+  margin: 1.75rem 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+.steps li {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: .75rem;
+}
+.steps strong { display: block; margin-bottom: .25rem; font-size: 1.0625rem; }
+
+.faq h3 { margin-top: 1.75rem; }
+.faq p { margin-bottom: .75rem; }
+
+@media print {
+  .site-header nav, .skip { display: none; }
+  body { background: #fff; color: #000; }
+}

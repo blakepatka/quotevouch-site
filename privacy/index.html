@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · QuoteVouch</title>
+<meta name="description" content="What the QuoteVouch iPhone app does with your information. The short version: your estimates stay on your iPhone.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="QuoteVouch home">
+      <picture>
+        <source srcset="../assets/logo-horizontal-on-dark.svg" media="(prefers-color-scheme: dark)">
+        <img src="../assets/logo-horizontal.svg" alt="QuoteVouch" width="185" height="40">
+      </picture>
+    </a>
+    <nav aria-label="Pages">
+      <a href="./" aria-current="page">Privacy</a>
+      <a href="../support/">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated December 14, 2026</p>
+
+<p class="lede">QuoteVouch (“the app”, “we”) reads a car repair estimate or invoice, explains it in plain language, and helps you decide what to ask before you pay. This page explains what the app does with your information.</p>
+<p>QuoteVouch is published by the developer listed as the seller on its App Store page.</p>
+
+<div class="callout">
+<p><strong>The short version: your estimates stay on your iPhone.</strong></p>
+<ul>
+<li>Photos, scans and PDFs of your estimates, the text read from them, your vehicles and your repair history are stored on your iPhone. They are not sent to us.</li>
+<li>Text is read from your documents on your iPhone, and explanations are written there too: by Apple Intelligence on iPhones that support it, and by QuoteVouch’s built-in explainer on the others. Nothing about your documents is sent to a cloud AI service.</li>
+<li>No ads, no analytics or tracking software, and we don’t sell your information.</li>
+<li>You need an account to use the app. What we keep on our servers is limited to your account, the status of your plan, a count of your analyses and routine technical records, such as logs.</li>
+</ul>
+</div>
+
+<h2 id="on-your-iphone">What stays on your iPhone</h2>
+<ul>
+<li>Photos, scans and PDFs of estimates and invoices, the text read from them, and the analysis of each one.</li>
+<li>Your vehicles (make, model, year, VIN, mileage), your repair history and your spending summaries.</li>
+<li>Your settings, including whether App Lock is on.</li>
+<li>If “Spotlight and Siri” is on, the title and shop name of a saved quote can appear in Spotlight search on your iPhone. Amounts, VINs and document text are never added to it.</li>
+</ul>
+<p>This information is kept in the app’s private storage and is protected by your iPhone’s encryption. Like other app data, it may be included in your iPhone backups, depending on your iOS settings (iCloud Backup or a computer backup).</p>
+
+<h2 id="leaves-your-iphone">What leaves your iPhone</h2>
+<p>The app talks to a server only in the situations below. None of them sends your documents, your photos or the text read from them.</p>
+
+<section class="flow" aria-labelledby="f-account">
+<h3 id="f-account">You create an account or sign in</h3>
+<dl>
+<dt>What is sent</dt>
+<dd>Your e-mail address and a password you choose, or, if you use Sign in with Apple or Google, the details they share with the app when you allow it, such as your e-mail address and name. Apple can hide your e-mail address behind a private relay address.</dd>
+<dt>Sent to</dt>
+<dd>Our account provider, Supabase, whose servers are in the United States. Apple or Google receives the sign-in request itself. QuoteVouch never sees your Apple or Google password.</dd>
+<dt>Why</dt>
+<dd>To sign you in, and to recognize you after a reinstall or on a new iPhone. Passwords for e-mail accounts are stored only in scrambled (hashed) form. If you use an e-mail account we send only account messages, such as confirming your address or resetting your password.</dd>
+</dl>
+</section>
+
+<section class="flow" aria-labelledby="f-start">
+<h3 id="f-start">You start your free analysis</h3>
+<dl>
+<dt>What is sent</dt>
+<dd>A request, from your signed-in account, asking whether your free analysis is still available. It contains nothing from the document. Subscribers are never asked.</dd>
+<dt>Sent to</dt>
+<dd>Our backend, hosted by Supabase.</dd>
+<dt>Why</dt>
+<dd>So a free analysis can’t be handed back by reinstalling the app or by using a second iPhone.</dd>
+</dl>
+</section>
+
+<section class="flow" aria-labelledby="f-finish">
+<h3 id="f-finish">You finish an analysis</h3>
+<dl>
+<dt>What is sent</dt>
+<dd>One count, with a random code made from the quote’s internal ID. It contains nothing from the document: no text, no amounts, no VIN and no shop name.</dd>
+<dt>Sent to</dt>
+<dd>Our backend, hosted by Supabase.</dd>
+<dt>Why</dt>
+<dd>To keep count of free analyses, and to guard the service against abuse.</dd>
+</dl>
+</section>
+
+<section class="flow" aria-labelledby="f-plan">
+<h3 id="f-plan">You subscribe, renew or restore a plan</h3>
+<dl>
+<dt>What is sent</dt>
+<dd>Apple handles the payment, and we never see your card or your Apple Account details. Apple’s signed record of the purchase goes to our backend. It carries the random ID of your QuoteVouch account, never your e-mail address. Apple may also tell our backend when a plan renews, expires or is refunded.</dd>
+<dt>Sent to</dt>
+<dd>Apple, and our backend hosted by Supabase.</dd>
+<dt>Why</dt>
+<dd>To unlock QuoteVouch Pro on your account and to restore it on a new iPhone. We keep the plan, its status and dates, and Apple’s subscription ID.</dd>
+</dl>
+</section>
+
+<section class="flow" aria-labelledby="f-vin">
+<h3 id="f-vin">You tap “Look up vehicle details”</h3>
+<dl>
+<dt>What is sent</dt>
+<dd>The 17-character VIN you entered, and nothing else.</dd>
+<dt>Sent to</dt>
+<dd>The U.S. National Highway Traffic Safety Administration’s public VIN decoder (vpic.nhtsa.dot.gov). Like any web request, it reaches NHTSA with your device’s IP address. It is not linked to your QuoteVouch account.</dd>
+<dt>Why</dt>
+<dd>To fill in the vehicle’s year, make, model and engine. NHTSA’s own privacy notice applies to that request.</dd>
+</dl>
+</section>
+
+<section class="flow" aria-labelledby="f-share">
+<h3 id="f-share">You export or share a report</h3>
+<dl>
+<dt>What is sent</dt>
+<dd>The file you choose to share.</dd>
+<dt>Sent to</dt>
+<dd>The app or person you choose in the iOS share sheet. QuoteVouch doesn’t send it anywhere itself.</dd>
+<dt>Why</dt>
+<dd>You decide.</dd>
+</dl>
+</section>
+
+<p>The app doesn’t collect your location, your contacts or your advertising identifier, and it doesn’t track you across other companies’ apps or websites. It uses the camera only when you scan, and it sees only the photos you pick yourself in the iOS photo picker.</p>
+
+<h2 id="who">Who handles information for us</h2>
+<ul>
+<li><strong>Supabase</strong> runs the account sign-in, our database and our server functions, from servers in the United States.</li>
+<li><strong>Apple</strong> provides Sign in with Apple, App Store payments and subscription records.</li>
+<li><strong>Google</strong> provides Sign in with Google, if you choose it.</li>
+<li><strong>The U.S. NHTSA</strong> decodes a VIN, if you ask it to.</li>
+<li><strong>An e-mail delivery service</strong> sends account messages, if you use an e-mail account.</li>
+</ul>
+<p>We use them only to run the app. We don’t sell your personal information, and we don’t share it for advertising. The app is meant for use in the United States, and our backend servers are there.</p>
+
+<h2 id="logs">Technical logs and security</h2>
+<p>Like any internet service, our backend host receives your device’s IP address and the time of each request, and keeps standard technical logs for a limited time to run, secure and fix the service. The account service’s logs can include your e-mail address, because signing in involves it. The server functions we wrote are built not to log e-mail addresses, names, VINs, amounts or document text, and the app never sends document text to any server. Connections are encrypted, and your sign-in session is kept in your iPhone’s Keychain.</p>
+
+<h2 id="choices">Your choices</h2>
+<ul>
+<li><strong>Delete your account:</strong> Settings → Account → Delete account…</li>
+<li><strong>Export what is on your iPhone:</strong> Settings → Your data → Export my data.</li>
+<li><strong>Delete everything on your iPhone:</strong> Settings → Your data → Delete everything on this device.</li>
+<li><strong>Ask for Face ID or your passcode when the app opens:</strong> Settings → Privacy and security → App lock.</li>
+<li><strong>Stop using Apple Intelligence for explanations:</strong> Settings → Preferences → Apple Intelligence. The app then uses its built-in explainer.</li>
+<li><strong>Keep quotes out of Spotlight:</strong> Settings → Privacy and security → Spotlight and Siri.</li>
+<li><strong>Camera:</strong> the app asks only when you start a scan, and you can change your answer in the iOS Settings app.</li>
+</ul>
+
+<h2 id="deleting">Deleting your account</h2>
+<p>Deleting your account removes it from our backend: your e-mail address, your name, your sign-in details, your plan record and your analysis counts. It doesn’t cancel an App Store subscription, which you manage in your Apple Account’s subscription settings. It doesn’t touch what is saved on your iPhone, and deleting that doesn’t touch your account. A small log of App Store notices (the type of notice, its time and Apple’s subscription ID, without your name, e-mail address or account ID) may be kept so the same notice isn’t processed twice.</p>
+
+<h2 id="keeping">How long we keep information</h2>
+<ul>
+<li><strong>On your iPhone:</strong> until you delete it, or delete the app.</li>
+<li><strong>On our servers:</strong> your account details, plan record and analysis counts, while your account exists. They are removed when you delete it.</li>
+<li><strong>Technical logs:</strong> for a limited time, set by our hosting provider.</li>
+</ul>
+
+<h2 id="children">Children</h2>
+<p>QuoteVouch isn’t directed to children under 13, and we don’t knowingly collect personal information from them.</p>
+
+<h2 id="changes">Changes to this policy</h2>
+<p>If we change this policy, we’ll update the date at the top. If the change is significant, we’ll also say so in the app or in the App Store update notes.</p>
+
+<h2 id="website">This website</h2>
+<p>These pages set no cookies and load no analytics, advertising, scripts or fonts from other sites. They are hosted on GitHub Pages, and GitHub may record visits under its own privacy statement.</p>
+
+<h2 id="contact">Contact</h2>
+<p>For questions about this policy or your information, see the <a href="../support/">Support page</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>QuoteVouch · Know before you pay.</p>
+    <p><a href="../">Home</a> · <a href="./">Privacy Policy</a> · <a href="../support/">Support</a></p>
+  </div>
+</footer>
+</body>
+</html>
